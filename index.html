@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Divisas</title>
+</head>
+<body>
+    <h1>Calculadora Divisa</h1>
+    <label for="cantidad">Cantidad</label>
+    <input type="number" id="cantidad" placeholder="Ingresa la cantidad">
+    <br>
+    <label for="tipo">Moneda a Convertir: </label>
+   <select id="tipo">
+        <option value="yen">Yen (JPY)</option>
+        <option value="libra">Libra Esterlina (GBP)</option>    
+        <option value="euro">Euro (EUR)</option>
+        <option value="dolar">Dólar (USD)</option>
+    </select>   
+    <button id="btnConvertir">Convertir</button>
+
+    <!--RESULTADOS-->
+    <div id="box">
+        <p id="resultado"></p>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
